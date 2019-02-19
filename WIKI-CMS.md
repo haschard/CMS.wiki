@@ -1,6 +1,6 @@
 
 ## Arguments
-<br/>The CMS function can requires the following arguments:
+<br/>The CMS function requires the following arguments:
 <br/>
 <br/>**DATAMAT**: a matrix data object
 <br/>**myOUTCOME**: a string indicating the outcome label
@@ -37,6 +37,8 @@
 <tr> <td>[,4]</td>  <td>2</td>  <td>0.722</td>  <td>0.342</td>  <td>0.552</td>  <td>0.625</td>  <td>-0.017</td></tr>
 </tbody>
 </table>
+<br/>
+<br/> The labels from that matrix (G, Y1, Y2, Y3,...) should be used to define the arguments defining the model considered (myOUTCOME, myPredictor, myFIXCOV, listCOVARIATES)
 <br/>
 
 ## Output format
