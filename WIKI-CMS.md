@@ -41,8 +41,9 @@
 <br/> Missing values are allowed and should be coded using standard code (NA)
 <br/>
 <br/>
+
 ## Output format
-<br/>The CMS function return an array including the following parameters:
+<br/>The CMS function returns an array including the following parameters:
 <br/>
 <br/>**beta.MA**: regression coefficient from the standard linear regression, adjusting only for the confounding factors
 <br/>**sd.MA**: the standard error of beta.MA
@@ -55,5 +56,7 @@
 <br/>**Lcov**: a string that list the covariates selected by their index column in the input matrix, seprated by comma 
 <br/>**pMUL**: the Manova p-vlaue for assocaition between all selected covariates and the predictor tested 
 <br/>**PcutoffBias**: smallest p-value for marginal association between the predictor and the covariate selected
+<br/>
+<br/>
 
 
